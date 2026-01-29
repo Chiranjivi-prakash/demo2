@@ -1,2 +1,2 @@
-# author by mountblue
-chiranjivi 
+# author
+chiranjivi
